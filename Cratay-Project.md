@@ -4,8 +4,8 @@ We are the Cratay group, created for a project based on the Software Design disc
 Members:
 
 ## Thayná Gomes da Silva 
-Studying Computer Science at Mackenzie
-Graduated in Computer Network Technician at IFSP- Campus Pirituba
-Internship at Combina Soluções
+* Studying Computer Science at Mackenzie
+* Graduated in Computer Network Technician at IFSP- Campus Pirituba
+* Internship at Combina Soluções
 
 ## Claudionor
