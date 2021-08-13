@@ -10,4 +10,4 @@ Members:
 * Internship at Combina Soluções
 
 ## Claudionor
-https://media4.giphy.com/media/tyaucwJExumhG/200.webp?cid=ecf05e47st5jr2ehvvm6fuewpd12z6otb3xr0oil94gzmsln&rid=200.webp&ct=g
+![](https://media.giphy.com/media/5fQyd7jM58m5y/source.gif)
