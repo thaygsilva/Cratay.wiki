@@ -14,6 +14,8 @@ Members:
 ## Claudionor Domingues da Silva
 ![](https://media.giphy.com/media/5fQyd7jM58m5y/source.gif)
 * Studying Computer Science at Mackenzie
+* Classical Music lover (Violin and Guitar player)
+* DaVince Resolve, Photoshop and Audacity (Hobbies)
 
 # Cratay Project
 Project business context:
