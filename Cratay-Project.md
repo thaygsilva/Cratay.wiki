@@ -16,5 +16,6 @@ Members:
 * Studying Computer Science at Mackenzie
 
 # Cratay Project
-Contexto de negócio do projeto:
-A Cratay é uma empresa de contratação de serviços técnicos de computadores e notebooks que atendem com prontidão e eficiência as necessidades de nossos clientes. Realizamos serviços como conserto, manutenção e montagem de dispositivos e instalação de softwares. Nossos profissionais atuam em todo estado de São Paulo e estão prontos para atendê-lo no menor tempo possível a partir da solicitação emitida por você.
+Project business context:
+
+Cratay is a contracting company for technical services for computers and notebooks that promptly and efficiently meet the needs of our customers. We perform services such as repair, maintenance and assembly of devices and software installation. Our professionals work throughout the state of São Paulo and are ready to serve you in the shortest time possible from the request issued by you.
