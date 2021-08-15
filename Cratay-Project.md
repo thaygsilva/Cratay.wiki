@@ -1,5 +1,7 @@
 ### Welcome to the Cratay wiki!
 
+***
+
 We are the Cratay group, created for a project based on the Software Design discipline.
 Members:
 
@@ -12,3 +14,7 @@ Members:
 ## Claudionor Domingues da Silva
 ![](https://media.giphy.com/media/5fQyd7jM58m5y/source.gif)
 * Studying Computer Science at Mackenzie
+
+# Cratay Project
+Contexto de negócio do projeto:
+A Cratay é uma empresa de contratação de serviços técnicos de computadores e notebooks que atendem com prontidão e eficiência as necessidades de nossos clientes. Realizamos serviços como conserto, manutenção e montagem de dispositivos e instalação de softwares. Nossos profissionais atuam em todo estado de São Paulo e estão prontos para atendê-lo no menor tempo possível a partir da solicitação emitida por você.
