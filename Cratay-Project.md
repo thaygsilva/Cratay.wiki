@@ -9,5 +9,6 @@ Members:
 * Graduated in Computer Network Technician at IFSP- Campus Pirituba
 * Internship at Combina Soluções
 
-## Claudionor
+## Claudionor Domingues da Silva
 ![](https://media.giphy.com/media/5fQyd7jM58m5y/source.gif)
+* Studying Computer Science at Mackenzie
