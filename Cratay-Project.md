@@ -10,12 +10,12 @@ Cratay is a contracting company for technical services for computers and noteboo
 
 # Project Scenario
 
-                                                          |              Positivo                  |               Negativo                 |
-                   -------------------------------------- | -------------------------------------- | -------------------------------------- |
-                    Fatores Internos                      |       Serviço de reparo imediato       |    Há possibilidade de não existir     |
-                                                          |                                        |  um técnico disponível em sua região.  |
-                   -------------------------------------- | -------------------------------------- | -------------------------------------- |
-                    Fatores externos                      |       Aumento do Home Office           |     Insegurança em certas regiões      |
+                                           |              Positivo                  |               Negativo                 |
+    -------------------------------------- | -------------------------------------- | -------------------------------------- |
+    Fatores Internos                       |       Serviço de reparo imediato       |    Há possibilidade de não existir     |
+                                           |                                        |  um técnico disponível em sua região.  |
+    -------------------------------------- | -------------------------------------- | -------------------------------------- |
+    Fatores externos                       |       Aumento do Home Office           |     Insegurança em certas regiões      |
                                                                                               
 
 ## Members:
