@@ -30,3 +30,9 @@ Cratay is a contracting company for technical services for computers and noteboo
 * Classical Music lover (Violin and Guitar player)
 * DaVince Resolve, Photoshop and Audacity (Hobbies)
 
+### Pedro Henrique Novicov de Andrade
+
+* Studying Computer Science at Mackenzie
+* Anime lover, gamer, and book aficionado
+* I have an American high school diploma from the University of Missouri
+
