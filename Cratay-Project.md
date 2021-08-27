@@ -8,6 +8,17 @@ We are the Cratay group, created for a project based on the Software Design disc
 
 Cratay is a contracting company for technical services for computers and notebooks that promptly and efficiently meet the needs of our customers. We perform services such as repair, support and assembly of devices and software installation. Our professionals work throughout the state of São Paulo and are ready to serve you in the shortest time possible from the request issued by you.
 
+# Project Scenario
+
+                                                    |              Positivo           |               Negativo                 |
+                                                    | ------------------------------- | -------------------------------------- |
+                                                    |                                 |                                        |
+                               Fatores Internos     |    Serviço de reparo imediato   |    Há possibilidade de não existir     |
+                                                    |                                 |  um técnico disponível em sua região.  |
+                                                    |                                 |                                        |
+                               Fatores externos     |       Aumento do Home Office    |     Insegurança em certas regiões      |
+                                                                                              
+
 ## Members:
 
 ### Thayná Gomes da Silva 
