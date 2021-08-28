@@ -16,6 +16,9 @@ Cratay is a contracting company for technical services for computers and noteboo
 |    Fatores externos                       |       Aumento do Home Office           |     Insegurança em certas regiões      |
                                                                                               
 
+![](https://imgur.com/GoXqU8n)
+
+
 ## Members:
 
 ### Thayná Gomes da Silva 
