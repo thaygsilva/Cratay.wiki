@@ -22,7 +22,7 @@ Our scenario is based on a service system for repairs and upgrades on computers 
 # Processo
 
 ![](https://i.imgur.com/GoXqU8n.png)
-[Disponível Aqui!](https://cdn.discordapp.com/attachments/880957845707849808/880971398661685288/diagram.png)
+[Disponível Aqui!](https://cdn.discordapp.com/attachments/880957845707849808/880973887259705354/diagram_2.png)
 
 
 ## Members:
