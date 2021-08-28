@@ -40,7 +40,7 @@ Our scenario is based on a service system for repairs and upgrades on computers 
 * DaVince Resolve, Photoshop and Audacity (Hobbies)
 
 ### Pedro Henrique Novicov de Andrade
-![](https://tenor.com/bg34r.gif)
+![]https://imgur.com/gallery/UoYdJmi)
 * Studying Computer Science at Mackenzie
 * Anime lover, gamer, and book aficionado
 * I have an American high school diploma from the University of Missouri
