@@ -19,7 +19,7 @@ Cratay is a contracting company for technical services for computers and noteboo
 # Processo
 
 ![](https://i.imgur.com/GoXqU8n.png)
-Disponível em : [Aqui!](https://cdn.discordapp.com/attachments/880957845707849808/880971398661685288/diagram.png)
+[Disponível Aqui!](https://cdn.discordapp.com/attachments/880957845707849808/880971398661685288/diagram.png)
 
 
 ## Members:
