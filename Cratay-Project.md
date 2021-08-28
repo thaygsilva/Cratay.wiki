@@ -11,6 +11,9 @@ Cratay is a contracting company for technical services for computers and noteboo
 # Scenario
 Our scenario is based on a service system for repairs and upgrades on computers and notebooks. Faced with the intensification of Home-office, several sectors had to adapt their business so that they continued to remain in the market. Taking advantage of this opportunity, Cratay emerged as a solution for those people who need this technical assistance.
 
+# Frontier
+We have a platform where clients will have access to the services and availability of IT Technicians. For Technicians, they will have an easier time finding clients.
+
 # Project Scenario
 
 |                                           |              Positivo                  |               Negativo                 |
