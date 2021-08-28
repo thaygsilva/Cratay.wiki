@@ -16,7 +16,10 @@ Cratay is a contracting company for technical services for computers and noteboo
 |    Fatores externos                       |       Aumento do Home Office           |     Insegurança em certas regiões      |
                                                                                               
 
+# Processo
+
 ![](https://i.imgur.com/GoXqU8n.png)
+Disponível em : [https://imgur.com/GoXqU8n](https://imgur.com/GoXqU8n)
 
 
 ## Members:
