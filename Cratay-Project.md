@@ -34,7 +34,7 @@ Our scenario is based on a service system for repairs and upgrades on computers 
 * Internship at Combina Soluções
 
 ### Claudionor Domingues da Silva
-![](https://imgur.com/2HMLLcJ)
+![](https://media.giphy.com/media/5fQyd7jM58m5y/giphy.gif?cid=ecf05e47kv3cap15swf80kqc8cqrx60weabezmqwodc3g2a9&rid=giphy.gif&ct=g)
 * Studying Computer Science at Mackenzie
 * Classical Music lover (Violin and Guitar player)
 * DaVince Resolve, Photoshop and Audacity (Hobbies)
