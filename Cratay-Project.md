@@ -8,6 +8,9 @@ We are the Cratay group, created for a project based on the Software Design disc
 
 Cratay is a contracting company for technical services for computers and notebooks that promptly and efficiently meet the needs of our customers. We perform services such as repair, support and assembly of devices and software installation. Our professionals work throughout the state of São Paulo and are ready to serve you in the shortest time possible from the request issued by you.
 
+# Scenario
+Our scenario is based on a service system for repairs and upgrades on computers and notebooks. Faced with the intensification of Home-office, several sectors had to adapt their business so that they continued to remain in the market. Taking advantage of this opportunity, Cratay emerged as a solution for those people who need this technical assistance.
+
 # Project Scenario
 
 |                                           |              Positivo                  |               Negativo                 |
