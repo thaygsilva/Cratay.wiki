@@ -16,10 +16,10 @@ We have a platform where clients will have access to the services and availabili
 
 # Project Scenario
 
-|                                           |              Positivo                  |               Negativo                 |
+|                                           |              Positive                  |               Negative                 |
 |    -------------------------------------- | -------------------------------------- | -------------------------------------- |
-|    Fatores Internos                       |       Serviço de reparo imediato       |    Há possibilidade de não existir um técnico disponível em sua região.    |
-|    Fatores externos                       |       Aumento do Home Office           |     Insegurança em certas regiões      |
+|    Internal Factors                       |       Immediate repair service         |    There is a possibility that there is not a technician available in your region.    |
+|    External factors                       |       Home Office increase             |     Insecurity in certain regions      |
                                                                                               
 
 # Scenario in BPMN
