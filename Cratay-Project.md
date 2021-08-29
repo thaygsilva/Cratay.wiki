@@ -6,13 +6,40 @@ We are the Cratay group, created for a project based on the Software Design disc
 
 Cratay is a contracting company for technical services for computers and notebooks that promptly and efficiently meet the needs of our customers. We perform services such as repair, support and assembly of devices and software installation. Our professionals work throughout the state of São Paulo and are ready to serve you in the shortest time possible from the request issued by you.
 
-# Scenario
-Our scenario is based on a service system for repairs and upgrades on computers and notebooks. Faced with the intensification of Home-office, several sectors had to adapt their business so that they continued to remain in the market. Taking advantage of this opportunity, Cratay emerged as a solution for those people who need this technical assistance.
-
 # Frontier
 We have a platform where clients will have access to the services and availability of IT Technicians. For Technicians, they will have an easier time finding clients.
 
+# Business List
+
+Client
++ Register on the platform, informing your personal data and address
++ Open service call when needed
++ Detail reason for occurrence
++ Inform if the service is urgent or not
++ Check available times
++ Schedule or request immediate service
++ Wait for confirmation
++ Wait technician
++ Rate service
++ Make payment
+
+Technician
++ Wait for request
++ Check if the customer lives in your region if the service is urgent
++ Check available hours if the service is urgent
++ Analyze customer request
++ Check if the tools are available
++ Confirm appointment
++ Go to service location
++ Perform service
++ Make service report
++ Close work order
+
+
 # Project Scenario
+
+Our scenario is based on a service system for repairs and upgrades on computers and notebooks. Faced with the intensification of Home-office, several sectors had to adapt their business so that they continued to remain in the market. Taking advantage of this opportunity, Cratay emerged as a solution for those people who need this technical assistance.
+
 
 |                                           |              Positive                  |               Negative                 |
 |    -------------------------------------- | -------------------------------------- | -------------------------------------- |
