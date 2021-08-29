@@ -1,8 +1,6 @@
 ### Welcome to the Cratay wiki!
-
-***
-
 We are the Cratay group, created for a project based on the Software Design discipline.
+***
 
 # Project business context:
 
