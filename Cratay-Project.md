@@ -40,8 +40,5 @@ Nosso cenário é baseado em um sistema de serviço para reparos e atualizaçõe
 
 # Fluxo de Atividades de Negócios
 
-![](https://i.imgur.com/GoXqU8n.png)
-[Disponível Aqui!](https://cdn.discordapp.com/attachments/880957845707849808/880974507429474304/diagram_1.png)
-
 ![](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png)
 
