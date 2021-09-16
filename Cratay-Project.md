@@ -32,7 +32,7 @@ Técnico
 
 Nosso cenário é baseado em um sistema de serviço para reparos e atualizações em computadores e notebooks. Diante da intensificação do Home-office, diversos setores tiveram que adequar seus negócios para que continuassem no mercado. Aproveitando essa oportunidade, a Cratay surgiu como uma solução para quem precisa dessa assistência técnica.
 
-|                                           |              Positive                  |               Negative                 |
+|                                           |              Positivo                  |               Negativo                 |
 |    -------------------------------------- | -------------------------------------- | -------------------------------------- |
 |    Fatores internos                       |       Serviço de reparo imediato       |    Existe a possibilidade de não haver um técnico disponível em sua região.    |
 |    Fatores externos                       |       Aumento do Home Office           |     Insegurança em certas regiões      |
