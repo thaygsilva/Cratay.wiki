@@ -1,32 +1,40 @@
 # Fronteira
-Contamos com uma plataforma onde os clientes terão acesso aos serviços e disponibilidade de Técnicos de TI. Para os técnicos, será mais fácil encontrar clientes.
+Contamos com uma plataforma onde os clientes terão acesso aos serviços de Técnicos de TI para instalação de softwares e manutenção de notebooks e computadores. Para os técnicos, será mais fácil encontrar clientes e vice-versa.
 
 # Lista de Negócios
 
 Cliente
-+ Cadastre-se na plataforma, informando seus dados pessoais e endereço
-+ Abra a chamada de serviço quando necessário
++ Acessa a plataforma de serviço
++ Se cadastra na plataforma, informando seus dados pessoais, endereço e forma de pagamento
 + Detalhe o motivo da ocorrência
-+ Informar se o atendimento é urgente ou não
-+ Verifique os horários disponíveis
-+ Agende ou solicite atendimento imediato
-+ Aguarde a confirmação
-+ Esperar técnico
-+ Taxa de serviço
-+ Faça o pagamento
++ Recebe confirmação de agendamento
++ Aguarda técnico
++ Avalia serviço
++ Faz o pagamento
+
+Cratay
++ Recebe dados do cliente
++ Recebe motivo da solicitação
++ Analisa se é urgente
++ Verifica horários e técnicos disponíveis
++ Agenda visita
++ Salva agendamento
++ Verifica qual região o cliente mora
++ Verifica técnicos disponíveis na região
++ Envia solicitação para técnico
++ Envia confirmação de agendamento para cliente
++ Encaminha data de urgência ou data de agendamento
++ Recebe relatório de serviço
++ Encerra ordem de serviço
++ Repassa o problema para outro técnico
 
 Técnico
-+ Aguarde o pedido
-+ Verifique se o cliente mora em sua região se o serviço for urgente
-+ Verifique o horário disponível se o serviço for urgente
-+ Analisar a solicitação do cliente
-+ Verifique se as ferramentas estão disponíveis
-+ Confirme o compromisso
-+ Vá para o local de serviço
++ Recebe solicitação
++ Analisa a solicitação
++ Confirma agendamento
++ Vai ao local de serviço
 + Executar serviço
-+ Faça relatório de serviço
-+ Fechar ordem de serviço
-
++ Cria relatório de serviço
 
 # Cenário do Projeto
 
@@ -35,7 +43,7 @@ Nosso cenário é baseado em um sistema de serviço para reparos e atualizaçõe
 |                                           |              Positivo                  |               Negativo                 |
 |    -------------------------------------- | -------------------------------------- | -------------------------------------- |
 |    Fatores internos                       |       Serviço de reparo imediato       |    Existe a possibilidade de não haver um técnico disponível em sua região.    |
-|    Fatores externos                       |       Aumento do Home Office           |     Insegurança em certas regiões      |
+|    Fatores externos                       |       Aumento do Home Office, aumento no uso das técnologias           |     Insegurança em certas regiões      |
                                                                                               
 
 # Fluxo de Atividades de Negócios
