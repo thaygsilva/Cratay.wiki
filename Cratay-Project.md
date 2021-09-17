@@ -54,3 +54,18 @@ Disponível para melhor visualização em: [https://github.com/thaygsilva/Cratay
 # Fluxo de Casos de Uso
 
 ![](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Casos_de_Uso_(Cratay).png)
+
+Cliente
++ Irá solicitar o serviço da Cratay
++ Informa seus dados, endereço e forma de pagamento do serviço
++ Realiza pagamento do serviço
+
+Cratay
++ Analisa a urgência da solicitação do cliente
++ Verifica horários e técnicos disponíveis
++ Registra a solicitação e encaminha para o técnico
+
+Técnico
++ Analisa a solicitação do serviço
++ Realiza o serviço solicitado
++ Cria relatório de serviço, indicando se resolveu o problema
