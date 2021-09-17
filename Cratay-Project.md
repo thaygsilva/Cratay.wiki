@@ -38,7 +38,7 @@ Técnico
 
 # Cenário do Projeto
 
-Nosso cenário é baseado em um sistema de serviço para reparos e atualizações em computadores e notebooks. Diante da intensificação do Home-office, diversos setores tiveram que adequar seus negócios para que continuassem no mercado. Aproveitando essa oportunidade, a Cratay surgiu como uma solução para quem precisa dessa assistência técnica.
+Nosso cenário é baseado em um sistema de serviço para reparos e atualizações em computadores e notebooks. Diante da intensificação do Home-office, diversos setores tiveram que adequar seus negócios para que continuassem no mercado. Aproveitando essa oportunidade, a Cratay surgiu como uma solução para quem precisa dessa assistência técnica. Nosso serviço atende grande parte da cidade de São Paulo, com técnicos altamente qualificados e treinados para resolver o seu problema.
 
 |                                           |              Positivo                  |               Negativo                 |
 |    -------------------------------------- | -------------------------------------- | -------------------------------------- |
@@ -49,6 +49,7 @@ Nosso cenário é baseado em um sistema de serviço para reparos e atualizaçõe
 # Fluxo de Atividades de Negócios
 
 ![](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png)
+Disponível para melhor visualização em: [https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png)
 
 # Fluxo de Casos de Uso
 
