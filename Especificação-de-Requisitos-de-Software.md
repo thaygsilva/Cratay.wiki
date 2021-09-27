@@ -114,6 +114,11 @@
 
 ***
 
+# Histórico de Revisão
+| Data       | Versão | Descrição                | Autor                         |
+| - | - | - | - |
+| 23/09/2021 | 1.0    | Especificação do Cenário | Claudionor Domingues da Silva |
+
 
 
 
