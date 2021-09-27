@@ -74,6 +74,43 @@
 
 ***
 
+# Casos de Solicita Serviço – Visão Cliente 
+| | |
+| - | - |
+| Identificador | UC002 |
+| Nome | Analisa a Urgência |
+| Atores | Cratay |
+| Sumário | Verificar se o cliente é necessário um técnico de imediato |
+| Complexidade | baixa |
+| Regras de Negócio | RN1,RN2,RN3,RN4 |
+| Pré-condições | Ter um problema |
+| Pós-condição | A informação da Urgência é guardada para ser utilizada no próximo passo |
+| Pontos de Inclusão | Não há |
+| Pontos de Extensão | Não há |
+
+***
+
+## Fluxo Principal
+| Ações do Ator | Ações do Sistema |
+| - | - |
+| 1. O cliente indica se o problema necessita de um conserto imediato ou se quer marcar um horário | 2. O sistema detecta a decisão do cliente <br/> 3. O sistema bate as informações dadas para chamar um técnico mais perto no horário disponível (imediato se urgente ou em horário marcado) |
+| 4. Técnico aceita solicitação do sistema e analisa a solicitação do cliente | 5. As informações do serviço são registrada  |
+
+***
+
+## Fluxos Alternativos
+#### Fluxo Alternativo – (Passo 1) – Erro no recebimento
+| Ações do Ator | Ações do Sistema |
+| - | - |
+|  | 2. Sistema informa erro pede para reenviar a informação |
+
+#### Fluxo Alternativo – (Passo 4) – O técnico recusa
+| Ações do Ator | Ações do Sistema |
+| - | - |
+| 4. O técnico recusa o pedido | 5. O sistema procura outro técnico |
+
+***
+
 # Histórico de Revisão
 | Data       | Versão | Descrição                | Autor                         |
 | - | - | - | - |
@@ -81,7 +118,7 @@
 
 ***
 
-# Casos de Solicita Serviço – Visão Cliente 
+# Casos de Cria relatório – Visão Técnico
 | | |
 | - | - |
 | Identificador | UC003 |
