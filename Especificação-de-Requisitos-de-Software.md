@@ -1,11 +1,10 @@
 # Regras de Negócio Casos de Uso
 |      Número        |             Regra de Negócio           |       
 | ------------------ | -------------------------------------- |
-|      RN1           |                                        |
-|      RN2           |                                        |      
-|      RN3           |                                        |
-|      RN4           |                                        |
-|      RN5           |                                        |
+|      RN1           | Tanto o técnico quanto o Usuário só poderão usar a plataforma quando seus dados forem comprovados |
+|      RN2           | Os Técnicos pessoas físicas não poderão ter antecedentes criminais|      
+|      RN3           | O cliente terá que deixar um cartão registrado(Provisório) |
+|      RN4           | Técnicos pessoas jurídicas devem entregar certidões negativas de probidade administrativa e inelegibilidade |                       
 
 ***
 
