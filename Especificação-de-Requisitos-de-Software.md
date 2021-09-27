@@ -23,7 +23,7 @@
 | Atores | Cliente(principal) |
 | Sumário | Permitir o Cliente solicitar |
 | Complexidade | Alta |
-| Regras de Negócio | ??? |
+| Regras de Negócio | RN1,RN2,RN3 |
 | Pré-condições | Possuir um cadastro mediante a forma de pagamento |
 | Pós-condição | Solicitação efeituada e armazenada no sistema
 | Pontos de Inclusão | Não há |
@@ -126,7 +126,7 @@
 | Atores | Técnico |
 | Sumário | Permitir que o técnico crie o relatório após realizar o serviço |
 | Complexidade | Média |
-| Regras de Negócio | ??? |
+| Regras de Negócio | RN1,RN2,RN4 |
 | Pré-condições | Técnico ter realizado o serviço |
 | Pós-condição | Efetivação do serviço e realização do relatório |
 | Pontos de Inclusão | Não há |
