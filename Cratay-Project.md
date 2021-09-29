@@ -6,7 +6,7 @@ Contamos com uma plataforma onde os clientes terão acesso aos serviços de Téc
 Cliente
 + Acessa a plataforma de serviço
 + Se cadastra na plataforma, informando seus dados pessoais, endereço e forma de pagamento
-+ Detalhe o motivo da ocorrência
++ Detalha o motivo da ocorrência
 + Recebe confirmação de agendamento
 + Aguarda técnico
 + Avalia serviço
@@ -43,7 +43,7 @@ Nosso cenário é baseado em um sistema de serviço para reparos e atualizaçõe
 |                                           |              Positivo                  |               Negativo                 |
 |    -------------------------------------- | -------------------------------------- | -------------------------------------- |
 |    Fatores internos                       |       Serviço de reparo imediato       |    Existe a possibilidade de não haver um técnico disponível em sua região.    |
-|    Fatores externos                       |       Aumento do Home Office, aumento no uso das técnologias           |     Insegurança em certas regiões      |
+|    Fatores externos                       |       Aumento do Home Office, aumento no uso das tecnologias           |     Insegurança em certas regiões      |
                                                                                               
 
 # Fluxo de Atividades de Negócios
