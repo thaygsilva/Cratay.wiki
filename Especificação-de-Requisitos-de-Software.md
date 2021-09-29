@@ -137,24 +137,23 @@
 ## Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| 1. Técnico abre sistema e informa dados | 2. Sistema identifica técnico <br/> 3. Sistema identifica serviço solicitado |
-| 4. Técnico cria relatório de serviço | 5. Sistema inicia cadastro de relatório de determinado serviço |
-| 6. Técnico especifica relatório de serviço | 7. Sistema exige que o técnico detalhe todo o serviço realizado <br/> 8. Sistema pergunta se o problema foi resolvido ou não |
-| 9. Técnico informa confirmação ou não confirmação de realização de serviço | 10. Sistema recebe confirmação de realização de serviço ou de não realização de serviço |
-| 11. Técnico envia relatório para Cratay | 12. Sistema recebe relatório do Técnico <br/> 13. Sistema armazena relatório <br/> 14. Sistema avalia se precisa repassar para outro técnico |
+| 1. Técnico cria relatório de serviço | 2. Sistema inicia cadastro de relatório de determinado serviço |
+| 3. Técnico especifica relatório de serviço | 4. Sistema exige que o técnico detalhe todo o serviço realizado <br/> 5. Sistema pergunta se o problema foi resolvido ou não |
+| 6. Técnico informa confirmação ou não confirmação de realização de serviço | 7. Sistema recebe confirmação de realização de serviço ou de não realização de serviço |
+| 8. Técnico envia relatório para Cratay | 9. Sistema recebe relatório do Técnico <br/> 10. Sistema armazena relatório <br/> 11. Sistema avalia se precisa repassar para outro técnico |
 
 ***
 
 ## Fluxos Alternativos
-#### Fluxo Alternativo – (Passo 2) – Identificação do técnico não encontrada
+#### Fluxo Alternativo – (Passo 2) – Detalhes insuficientes do relatório
 | Ações do Ator | Ações do Sistema |
 | - | - |
-|  | 2. Sistema informa que não existe dados armazenados no sistema <br/> 3. Sistema volta para página de cadastro |
+|  | 4. Técnico não preenche todas informações necessárias do relatório <br/> 1. Sistema não completa criação de relatório |
 
 #### Fluxo Alternativo – (Passo 4) – Técnico não cadastra relatório
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| 4. Técnico não cadastra relatório | 5. Sistema não armazena o relatório |
+| 1. Técnico não cadastra relatório | 10. Sistema não armazena o relatório |
 
 ***
 
