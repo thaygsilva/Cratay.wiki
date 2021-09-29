@@ -127,8 +127,8 @@
 | Sumário | Permitir que o técnico crie o relatório após realizar o serviço |
 | Complexidade | Média |
 | Regras de Negócio | RN1,RN2,RN4 |
-| Pré-condições | Técnico ter realizado o serviço |
-| Pós-condição | Efetivação do serviço e realização do relatório |
+| Pré-condições | Técnico tentou realizar o serviço |
+| Pós-condição | Relatório é salvo na plataforma  |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 
