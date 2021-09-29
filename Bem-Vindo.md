@@ -1,5 +1,5 @@
 ### Bem-vindo ao wiki Cratay
-Somos o grupo Cratay, criado para um projeto baseado na disciplina de Design de Software.
+Somos o grupo Cratay, criado para um projeto baseado na disciplina de Projeto de Software.
 ***
 
 # Contexto empresarial do projeto:
