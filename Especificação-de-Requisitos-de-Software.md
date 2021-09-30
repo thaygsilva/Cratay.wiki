@@ -138,9 +138,9 @@
 | Ações do Ator | Ações do Sistema |
 | - | - |
 | 1. Técnico cria relatório de serviço | 2. Sistema inicia cadastro de relatório de determinado serviço |
-| 3. Técnico especifica relatório de serviço | 4. Sistema exige que o técnico detalhe todo o serviço realizado <br/> 5. Sistema pergunta se o problema foi resolvido ou não |
-| 6. Técnico informa confirmação ou não confirmação de realização de serviço | 7. Sistema recebe confirmação de realização de serviço ou de não realização de serviço |
-| 8. Técnico envia relatório para Cratay | 9. Sistema recebe relatório do Técnico <br/> 10. Sistema armazena relatório <br/> 11. Sistema avalia se precisa repassar para outro técnico |
+| 3. Técnico especifica relatório de serviço | 4. Sistema exige que o técnico detalhe todo o serviço realizado <br/> 5. Sistema pergunta se houve algum custo adicional ao serviço realizado <br/> | 6. Sistema pergunta se o problema foi resolvido ou não |
+| 7. Técnico informa confirmação ou não confirmação de realização de serviço | 8. Sistema recebe confirmação de realização de serviço ou de não realização de serviço | 
+| 9. Técnico envia relatório para Cratay | 10. Sistema recebe relatório do Técnico <br/> 11. Sistema armazena relatório <br/> 12. Sistema avalia se precisa repassar para outro técnico ou encerrar a ordem de trabalho |
 
 ***
 
@@ -153,7 +153,7 @@
 #### Fluxo Alternativo – (Passo 4) – Técnico não cadastra relatório
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| 1. Técnico não cadastra relatório | 10. Sistema não armazena o relatório |
+| 1. Técnico não cadastra relatório | 11. Sistema não armazena o relatório |
 
 ***
 
