@@ -148,7 +148,7 @@
 #### Fluxo Alternativo – (Passo 2) – Detalhes insuficientes do relatório
 | Ações do Ator | Ações do Sistema |
 | - | - |
-|  | 4. Técnico não preenche todas informações necessárias do relatório <br/> 1. Sistema não completa criação de relatório |
+| 4. Técnico não preenche todas informações necessárias do relatório  | 1. Sistema não completa criação de relatório |
 
 #### Fluxo Alternativo – (Passo 4) – Técnico não cadastra relatório
 | Ações do Ator | Ações do Sistema |
