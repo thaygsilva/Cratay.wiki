@@ -52,7 +52,6 @@ Nosso cenário é baseado em um sistema de serviço para reparos e atualizaçõe
 Disponível para melhor visualização em: [https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png)
 
 # Fluxo de Casos de Uso
-
 ![](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Casos_de_Uso_(Cratay).png)
 
 Cliente
@@ -69,3 +68,30 @@ Técnico
 + Analisa a solicitação do serviço
 + Realiza o serviço solicitado
 + Cria relatório de serviço, indicando se resolveu o problema
+
+# Fluxo de Classes
+![](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Classes_(Cratay).png)
+
+# Dicionário do Fluxo de Classes
+## **_Classes:_**
+### **Cliente:**
++ Atributos: Usuário, Email e senha.
++ Funções: Realiza pedidos
+### **Técnico:**
++ Atributos: Usuário, Email e senha
++ Funções: Realiza serviços
+### **Relatório:**
++ Atributos: Descrição do serviço, observações e conclusões
++ Função: Esclarecimento pós serviço
+### **Ordem de Serviço:**
++ Atributos: Motivo de Solicitação e Urgência
++ Função: Facilitação do serviço
+### **Pagamento:**
++ Atributos: Valor e situação
++ Função: Compensar o técnico
+### **Avaliação:**
++ Atributos: Classificação e comentários
++ Função: Controle de Qualidade
+### **Serviço:**
++ Atributos: Dia e Horário
++ Função: Realizar o serviço emitido pelo cliente
