@@ -34,11 +34,6 @@
 ## Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| 1. Cliente informa seu e-mail e CPF e solicita o serviço | 2. Sistema Cratay busca por e-mail e CPF por cadastro anterior <br/> 3. Sistema exibe formulário identificação do candidato (nome, sexo, data nascimento, nacionalidade, endereço residencial) , CEP e forma de pagamento |
-| 4. Cliente preenche formulário de identificação e submete | 5. Sistema recebe e armazena os dados <br/> 6. Sistema exibe espera de confirmação do formulário do Perfil a ser cadastrado |
-| 7.   Cliente valida o formulário e submete  | 8.	Sistema valida e armazena os dados <br/> 9.	Sistema exibe termo de compromisso com a plataforma Cratay  |
-| 10. Cliente aceita os termos e condições estabelecidas no pela plataforma Cratay | 11. Sistema armazena o aceite e muda a situação do candidato para “Aguardando Validação” <br/> 12.	Sistema envia e-mail de validação do e-mail do candidato <br/> 13.	Sistema exibe mensagem solicitando a validação do e-mail informado com tempo determinado |
-| 14. Cliente acessa seu e-mail e valida o e-mail clicando no link de validação enviado por e-mail  | 15.	Sistema atualiza situação do candidato para “Aguardando aprovação” <br/> 16.	Sistema informa a situação do candidato que está esperando a aprovação de sua afiliação pela Cratay e deve receber um retorno |
 | 17.	Cliente informa os motivos da solicitação | 18.	Sistema recebe motivo da solicitação <br/> 19.	Sistema analisa se a solicitação é urgente <br/> 20.	Sistema envia retorno ao cliente sobre a solicitação via e-mail|
 
 ***
