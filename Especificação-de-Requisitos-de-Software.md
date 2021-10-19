@@ -154,6 +154,7 @@
 # Protótipo Criar Relatório
 
 ![](https://github.com/thaygsilva/Cratay/blob/923cbd30eb40a6d6b23b22fec1d4c428e934f3f7/Criar_Relatorio.png)
+Acesso em: https://www.figma.com/file/lg4eHSqDqtlNR6gKYElSBR/Cratay-Project?node-id=0%3A1
 
 
 
