@@ -109,7 +109,7 @@
 # Histórico de Revisão
 | Data       | Versão | Descrição                | Autor                         |
 | - | - | - | - |
-| 29/09/2021 | 1.0    | Especificação do Cenário | Thayná Gomes |
+| 19/10/2021 | 1.0    | Especificação do Cenário | Thayná Gomes |
 
 ***
 
@@ -153,7 +153,7 @@
 ***
 #Protótipo Criar Relatório
 
-
+![](https://github.com/thaygsilva/Cratay/blob/923cbd30eb40a6d6b23b22fec1d4c428e934f3f7/Criar_Relatorio.png)
 
 
 
