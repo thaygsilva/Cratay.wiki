@@ -69,7 +69,7 @@
 
 ***
 
-# Casos de Solicita Serviço – Visão Cliente 
+# Casos de Analisa a Urgência – Visão Cliente 
 | | |
 | - | - |
 | Identificador | UC002 |
