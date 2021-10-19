@@ -69,7 +69,7 @@
 
 ***
 
-# Casos de Analisa a Urgência – Visão Cliente 
+# Casos de Analisa a Urgência – Visão Cratay
 | | |
 | - | - |
 | Identificador | UC002 |
