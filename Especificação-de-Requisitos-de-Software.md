@@ -151,6 +151,10 @@
 | 1. Técnico não cadastra relatório | 11. Sistema não armazena o relatório |
 
 ***
+#Protótipo Criar Relatório
+
+
+
 
 
 
