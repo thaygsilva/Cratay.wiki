@@ -151,7 +151,7 @@
 | 1. Técnico não cadastra relatório | 11. Sistema não armazena o relatório |
 
 ***
-#Protótipo Criar Relatório
+# Protótipo Criar Relatório
 
 ![](https://github.com/thaygsilva/Cratay/blob/923cbd30eb40a6d6b23b22fec1d4c428e934f3f7/Criar_Relatorio.png)
 
