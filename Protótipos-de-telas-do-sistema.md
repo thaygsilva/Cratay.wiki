@@ -1,5 +1,10 @@
 # Protótipo Solicitar Serviço
-## Abertura/Tela Inicial
+## Abertura/Tela Inicial(Login)
+![](https://github.com/thaygsilva/Cratay/blob/main/Soliticar%20Serviço%20-%20Claudionor%20Domingues.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Login%20-%20Claudionor%20Domingues.png)
+## Configurações/Menu Inicial
+![](https://github.com/thaygsilva/Cratay/blob/main/Configura%C3%A7%C3%B5es%20-%20Claudionor%20Domingues.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Menu%20Inicial%20-%20Claudionor%20Domingues.png)
 
 
 ***
