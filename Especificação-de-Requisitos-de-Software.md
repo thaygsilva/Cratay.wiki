@@ -37,7 +37,7 @@
 | 1.	Cliente informa se a solicitação é urgente, caso contrário procede ao passo 9 | 2.	Sistema solicita informações sobre o agendamento |
 | 3.	Cliente informa o Endereço, tipo de serviço e Data com dia da semana para começar | 4. Sistema informa Datas e Horários disponíveis <br/> 5. Sistema informa Horário, Nome e ID de Técnicos conforme a Data <br/> 6. Sistema solicita confirmação do agendamento |
 | 7. Cliente confere os dados e procede | 8. Sistema armazena o agendamento |
-|-| 9.	Sistema solicita o motivo da solicitação <br/> 10. Sistema localiza técnico mais próximo <br/> 11. Sistema confirma com técnico |
+| | 9.	Sistema solicita o motivo da solicitação <br/> 10. Sistema localiza técnico mais próximo <br/> 11. Sistema confirma com técnico |
 | 12. Cliente recebe localização, distância e horário do técnico.
 
 ***
