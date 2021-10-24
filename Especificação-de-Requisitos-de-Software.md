@@ -34,7 +34,7 @@
 ## Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| 1.	Cliente informa se a solicitação é urgente ou que deseja agendar | 2.	Sistema recebe motivo da solicitação <br/> 3.	Sistema analisa se a solicitação é urgente <br/> 4.	Sistema envia retorno ao cliente sobre a solicitação via e-mail|
+| 1.	Cliente informa se a solicitação é urgente ou que deseja agendar | 2.	Sistema recebe motivo da solicitação <br/> 3.	Sistema analisa se a solicitação é urgente <br/> 4.	Sistema envia retorno ao cliente sobre a realização do agendamento ou localização do Técnico mais proximo.|
 
 ***
 
