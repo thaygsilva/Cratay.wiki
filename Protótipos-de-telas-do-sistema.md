@@ -5,14 +5,30 @@
 ## Configurações/Menu Inicial
 ![](https://github.com/thaygsilva/Cratay/blob/main/Configura%C3%A7%C3%B5es%20-%20Claudionor%20Domingues.png)
 ![](https://github.com/thaygsilva/Cratay/blob/main/Menu%20Inicial%20-%20Claudionor%20Domingues.png)
-
+## Opção de Agendamento
+![](https://github.com/thaygsilva/Cratay/blob/main/Op%C3%A7%C3%B5es%20de%20Agendamento%20-%20Claudionor%20Domingues.png)
+## Agendar Horário
+![](https://github.com/thaygsilva/Cratay/blob/main/Informa%C3%A7%C3%B5es%20-%20Claudionor%20Domingues.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Calend%C3%A1rio%20-%20Claudionor%20Domingues.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Op%C3%A7%C3%B5es%20de%20Hor%C3%A1rios-%20Claudionor%20Domingues.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Op%C3%A7%C3%B5es%20de%20T%C3%A9cnicos%20-%20Claudionor%20Domingues.png)
+## Confirmação do Agendamento
+![](https://github.com/thaygsilva/Cratay/blob/main/Confirma%C3%A7%C3%A3o%20de%20Agendamento%20-%20Claudionor%20Domingues.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Solicita%C3%A7%C3%A3o%20Realizada%20-%20Claudionor%20Domingues.png)
+## Atendimento Imediato
+![](https://github.com/thaygsilva/Cratay/blob/main/Motivo%20da%20Solicita%C3%A7%C3%A3o%20(Urg%C3%AAncia)%20-%20Claudionor%20Domingues.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Localiza%C3%A7%C3%A3o%20do%20T%C3%A9cnico%20-%20Claudionor%20Domingues.png)
+<br/>Acesso em: https://www.figma.com/file/lg4eHSqDqtlNR6gKYElSBR/Cratay-Project?node-id=18%3A2
 
 ***
-## Protótipo Criar Relatório
+
+# Protótipo Criar Relatório
 
 ![](https://github.com/thaygsilva/Cratay/blob/923cbd30eb40a6d6b23b22fec1d4c428e934f3f7/Criar_Relatorio.png)
 Acesso em: https://www.figma.com/file/lg4eHSqDqtlNR6gKYElSBR/Cratay-Project?node-id=0%3A1
+
 ***
+
 # Protótipo Análise de Urgência
 
 ![](https://github.com/thaygsilva/Cratay/blob/main/Analise%20de%20Urg%C3%AAncia.png)
