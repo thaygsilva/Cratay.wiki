@@ -40,25 +40,17 @@
 
 ## Fluxos Alternativos
 
-#### Fluxo Alternativo – (Passo 2) – E-mail ou CPF não encontrado 
-| Ações do Ator | Ações do Sistema |
-| - | - |
-| | 2.	Sistema informa que não existe dados armazenados no sistema <br/> 3.	Sistema volta para página de solicitação |
-
-#### Fluxo Alternativo - (Passo 5) - Dados Inválidos ou Não Informados
+#### Fluxo Alternativo - (Passo 3) - Dados Inválidos ou Não Informados
 | Ações do Ator | Ações do Sistema |
 | - | - |
 | | 5.   Sistema informa que existem campos do formulário inconsistentes e os marca vermelho <br/> 6.   Sistema continua no passo 4|
 
-#### Fluxo Alternativo - (Passo 11) - Não aceita os Termos e condições de uso
+#### Fluxo Alternativo - (Passo 3) - A data do agendamento é inválida
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| | 11.  Sistema informa que os termos não foram aceitos no formulário <br/> 12.  Sistema exibe mensagem informando o encerramento do processo do aplicativo |
+| | 3.  Sistema informa que a Data do agendamento é inválida <br/> 12.  Sistema exibe mensagem informando que a Data deve ser maior ou igual a hoje. |
 
-#### Fluxo Alternativo - (Passo 15) – E-mail se torna inválido
-| Ações do Ator | Ações do Sistema |
-| - | - |
-| | 15.	Sistema informa que o e-mail não é mais válido para a aprovação <br/> 16.	Sistema volta para o passo 14 |
+
 
 ***
 
