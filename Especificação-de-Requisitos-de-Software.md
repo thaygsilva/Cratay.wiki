@@ -34,7 +34,11 @@
 ## Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| 1.	Cliente informa se a solicitação é urgente ou que deseja agendar | 2.	Sistema recebe motivo da solicitação <br/> 3.	Sistema solicita informações sobre o agendamento <br/> 4.	Sistema envia retorno ao cliente sobre a realização do agendamento ou localização do Técnico mais proximo.|
+| 1.	Cliente informa se a solicitação é urgente, caso contrário procede ao passo 9 | 2.	Sistema solicita informações sobre o agendamento |
+| 3.	Cliente informa o Endereço, tipo de serviço e Data com dia da semana para começar | 4. Sistema informa Datas e Horários disponíveis <br/> 5. Sistema informa Horário, Nome e ID de Técnicos conforme a Data <br/> 6. Sistema solicita confirmação do agendamento |
+| 7. Cliente confere os dados e procede | 8. Sistema armazena o agendamento |
+|-| 9.	Sistema solicita o motivo da solicitação <br/> 10. Sistema localiza técnico mais próximo <br/> 11. Sistema confirma com técnico |
+| 12. Cliente recebe localização, distância e horário do técnico.
 
 ***
 
@@ -43,14 +47,27 @@
 #### Fluxo Alternativo - (Passo 3) - Dados Inválidos ou Não Informados
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| | 5.   Sistema informa que existem campos do formulário inconsistentes e os marca vermelho <br/> 6.   Sistema continua no passo 4|
+| | 3.   Sistema informa que existem campos do formulário inconsistentes e os marca vermelho <br/> 4.   Sistema continua no passo 2|
 
 #### Fluxo Alternativo - (Passo 3) - A data do agendamento é inválida
 | Ações do Ator | Ações do Sistema |
 | - | - |
-| | 3.  Sistema informa que a Data do agendamento é inválida <br/> 12.  Sistema exibe mensagem informando que a Data deve ser maior ou igual a hoje. |
+| | 3.  Sistema informa que a Data do agendamento é inválida <br/> 4.  Sistema exibe mensagem informando que a Data deve ser maior ou igual a hoje. |
 
+#### Fluxo Alternativo - (Passo 9) - Motivo ignorado
+| Ações do Ator | Ações do Sistema |
+| - | - |
+| | 9. Sistema informa ao cliente que a solicitação foi negada por falta de compreensão <br/> 10. Sistema continua no passo 1|
 
+#### Fluxo Alternativo - (Passo 10) - Técnico não localizado
+| Ações do Ator | Ações do Sistema |
+| - | - |
+| | 10. Sistema informa ao cliente que não foi possível encontrar um técnico próximo a região <br/> 11. Sistema continua no passo 1|
+
+#### Fluxo Alternativo - (Passo 11) - Técnico ocioso
+| Ações do Ator | Ações do Sistema |
+| - | - |
+| | 11. Sistema informa ao cliente que a conexão com o técnico foi perdida  <br/> 11. Sistema continua no passo 1|
 
 ***
 
