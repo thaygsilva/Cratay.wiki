@@ -158,7 +158,7 @@ Acesso em: https://www.figma.com/file/lg4eHSqDqtlNR6gKYElSBR/Cratay-Project?node
 
 # Protótipo Análise de Urgência
 
-
+![](https://github.com/thaygsilva/Cratay/blob/main/Analise%20de%20Urg%C3%AAncia.png)
 Acesso em: https://www.figma.com/file/lg4eHSqDqtlNR6gKYElSBR/?node-id=24%3A4
 
 
