@@ -52,7 +52,7 @@ Nosso cenário é baseado em um sistema de serviço para reparos e atualizaçõe
 Disponível para melhor visualização em: [https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Atividades_de_Negócio_(Cratay).png)
 
 # Fluxo de Casos de Uso
-![](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Casos_de_Uso_(Cratay).png)
+![](https://github.com/thaygsilva/Cratay/blob/59ed38f2aad40c7e8fa302e8fb565ff565e91b89/Fluxo_caso_de_uso.png)
 
 Cliente
 + Irá solicitar o serviço da Cratay
