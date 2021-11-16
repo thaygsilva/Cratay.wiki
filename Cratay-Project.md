@@ -95,3 +95,9 @@ Técnico
 ### **Serviço:**
 + Atributos: Dia e Horário
 + Função: Realizar o serviço emitido pelo cliente
+
+# Diagrama de Sequência
+## Caso de Uso: Solicitar Serviço
+![](https://github.com/thaygsilva/Cratay/blob/main/diagramaSolicitaServico.png)
+## Caso de Uso: Cria Relatório
+![](https://github.com/thaygsilva/Cratay/blob/main/diagramaCriaRelatorio.png)
