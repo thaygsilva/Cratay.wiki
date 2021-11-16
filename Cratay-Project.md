@@ -75,16 +75,16 @@ Técnico
 # Dicionário do Fluxo de Classes
 ## **_Classes:_**
 ### **Cliente:**
-+ Atributos: Usuário, Email e senha.
++ Atributos: Usuario, Email e senha.
 + Funções: Realiza pedidos
 ### **Técnico:**
-+ Atributos: Usuário, Email e senha
++ Atributos: idTecnico, Disponibilidade, Endereço, Email e senha
 + Funções: Realiza serviços
 ### **Relatório:**
-+ Atributos: Descrição do serviço, observações e conclusões
++ Atributos: id, DescricaoServico, observacoes e conclusao
 + Função: Esclarecimento pós serviço
 ### **Ordem de Serviço:**
-+ Atributos: Motivo de Solicitação e Urgência
++ Atributos: tipoServico, Motivo de Solicitação e Urgência
 + Função: Facilitação do serviço
 ### **Pagamento:**
 + Atributos: Valor e situação
@@ -93,7 +93,7 @@ Técnico
 + Atributos: Classificação e comentários
 + Função: Controle de Qualidade
 ### **Serviço:**
-+ Atributos: Dia e Horário
++ Atributos: Data, Horário, opcaoAgendamento
 + Função: Realizar o serviço emitido pelo cliente
 
 # Diagrama de Sequência
