@@ -70,7 +70,7 @@ Técnico
 + Cria relatório de serviço, indicando se resolveu o problema
 
 # Fluxo de Classes
-![](https://github.com/thaygsilva/Cratay/blob/main/Fluxo_Classes_(Cratay).png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Diagrama%20de%20Classes.png)
 
 # Dicionário do Fluxo de Classes
 ## **_Classes:_**
