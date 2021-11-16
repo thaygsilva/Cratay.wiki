@@ -53,6 +53,8 @@
 | | 3.  Sistema informa que a Data do agendamento é inválida <br/> 4.  Sistema exibe mensagem informando que a Data deve ser maior ou igual a hoje. |
 
 #### Fluxo Alternativo - (Passo 1) - O cliente escolhe solicita serviço urgente
+| Ações do Ator | Ações do Sistema |
+| - | - |
 | | 2.	Sistema solicita o motivo da solicitação <br/> 3. Sistema localiza técnico mais próximo <br/> 4. Sistema confirma com técnico |
 | 5. Cliente recebe localização, distância e horário do técnico.
 
