@@ -101,3 +101,5 @@ Técnico
 ![](https://github.com/thaygsilva/Cratay/blob/main/diagramaSolicitaServico.png)
 ## Caso de Uso: Cria Relatório
 ![](https://github.com/thaygsilva/Cratay/blob/main/diagramaCriaRelatorio.png)
+## Caso de Uso: Verificar Urgência
+![](https://github.com/thaygsilva/Cratay/blob/main/sd%20Verificar%20Uregencia.png)
