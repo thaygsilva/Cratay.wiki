@@ -102,5 +102,6 @@ Técnico
 ## Caso de Uso: Cria Relatório
 ![](https://github.com/thaygsilva/Cratay/blob/main/diagramaCriaRelatorio.png)
 ![](https://github.com/thaygsilva/Cratay/blob/9f7faf3bc2b4780d4e710befef1c0f038c5c63cb/diagramaSeqCriaRelatorio.png)
+![](https://github.com/thaygsilva/Cratay/blob/5c55a75eb010da84cc1ca5fd193521e1002ae88e/CasodeUsoFuncaoCriaRelatorio.png)
 ## Caso de Uso: Verificar Urgência
 ![](https://github.com/thaygsilva/Cratay/blob/main/sd%20Verificar%20Uregencia.png)
