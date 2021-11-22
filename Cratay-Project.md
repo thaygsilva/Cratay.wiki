@@ -105,3 +105,4 @@ Técnico
 ![](https://github.com/thaygsilva/Cratay/blob/5c55a75eb010da84cc1ca5fd193521e1002ae88e/CasodeUsoFuncaoCriaRelatorio.png)
 ## Caso de Uso: Verificar Urgência
 ![](https://github.com/thaygsilva/Cratay/blob/main/sd%20Verificar%20Uregencia.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Verificar%20Urgencia%20COMP.png)
