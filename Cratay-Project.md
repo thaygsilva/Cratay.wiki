@@ -106,3 +106,4 @@ Técnico
 ## Caso de Uso: Verificar Urgência
 ![](https://github.com/thaygsilva/Cratay/blob/main/sd%20Verificar%20Uregencia.png)
 ![](https://github.com/thaygsilva/Cratay/blob/main/Verificar%20Urgencia%20COMP.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/Verifica%20Urgencia_diag.png)
