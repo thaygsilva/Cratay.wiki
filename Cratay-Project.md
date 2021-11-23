@@ -71,6 +71,12 @@ Técnico
 
 # Fluxo de Classes
 ![](https://github.com/thaygsilva/Cratay/blob/main/Diagrama%20de%20Classes.png)
+### Caso de Uso: Solicitar Serviço
+![](https://github.com/thaygsilva/Cratay/blob/main/diagrama%20de%20classe%20(Solicita%20Serviço).png)
+### Caso de Uso: Cria Relatório
+![](https://github.com/thaygsilva/Cratay/blob/5c55a75eb010da84cc1ca5fd193521e1002ae88e/CasodeUsoFuncaoCriaRelatorio.png)
+### Caso de Uso: Verificar Urgência
+![](https://github.com/thaygsilva/Cratay/blob/main/Verifica%20Urgencia_diag.png)
 
 # Dicionário do Fluxo de Classes
 ## **_Classes:_**
@@ -99,11 +105,11 @@ Técnico
 # Diagrama de Sequência
 ## Caso de Uso: Solicitar Serviço
 ![](https://github.com/thaygsilva/Cratay/blob/main/diagramaSolicitaServico.png)
+![](https://github.com/thaygsilva/Cratay/blob/main/diagrama%20de%20sequencia%20(Solicita%20Serviço).png)
 ## Caso de Uso: Cria Relatório
 ![](https://github.com/thaygsilva/Cratay/blob/16efd2201f1721ecee0a725ee566261c4539d7a1/DiagramaSeq1CriaRelatorio.png)
 ![](https://github.com/thaygsilva/Cratay/blob/9f7faf3bc2b4780d4e710befef1c0f038c5c63cb/diagramaSeqCriaRelatorio.png)
-![](https://github.com/thaygsilva/Cratay/blob/5c55a75eb010da84cc1ca5fd193521e1002ae88e/CasodeUsoFuncaoCriaRelatorio.png)
+
 ## Caso de Uso: Verificar Urgência
 ![](https://github.com/thaygsilva/Cratay/blob/main/sd%20Verificar%20Uregencia.png)
 ![](https://github.com/thaygsilva/Cratay/blob/main/Verificar%20Urgencia%20COMP.png)
-![](https://github.com/thaygsilva/Cratay/blob/main/Verifica%20Urgencia_diag.png)
