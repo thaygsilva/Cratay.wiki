@@ -74,7 +74,7 @@ Técnico
 ### Caso de Uso: Solicitar Serviço
 ![](https://github.com/thaygsilva/Cratay/blob/main/diagrama%20de%20classe%20(Solicita%20Serviço).png)
 ### Caso de Uso: Cria Relatório
-![](https://github.com/thaygsilva/Cratay/blob/5c55a75eb010da84cc1ca5fd193521e1002ae88e/CasodeUsoFuncaoCriaRelatorio.png)
+![](https://github.com/thaygsilva/Cratay/blob/cd9ea4c0e5e12a068b1c1f3b4f17dd84ee1bbe7a/DiagramadeClassesCriaRelatorio.png)
 ### Caso de Uso: Verificar Urgência
 ![](https://github.com/thaygsilva/Cratay/blob/main/Verifica%20Urgencia_diag.png)
 
